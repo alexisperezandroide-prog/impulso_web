@@ -1,6 +1,6 @@
 /* ================= VARIABLES Y RESET ================= */
 :root {
-  --verde-primario: #10B981;
+  --verde-primario: #059669;
   --verde-oscuro: #149772;
   --verde-suave: #ECFDF5;
   --azul-oscuro: #0F172A;
@@ -295,7 +295,7 @@ img, svg {
 .proyecto-imagen img {
   width: 100%;
   height: 100%;
-  object-fit: reverse-cover;
+  object-fit: cover;
   object-position: top;
 }
 
