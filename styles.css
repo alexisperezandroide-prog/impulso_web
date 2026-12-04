@@ -1,0 +1,417 @@
+/* ================= VARIABLES Y RESET ================= */
+:root {
+  --verde-primario: #10B981;
+  --verde-oscuro: #149772;
+  --verde-suave: #ECFDF5;
+  --azul-oscuro: #0F172A;
+  --texto-gris: #475569;
+  --fondo-claro: #F8FAFC;
+  --blanco: #ffffff;
+  --borde: #E2E8F0;
+  --radio: 12px;
+  --sombra: 0 4px 20px rgba(15, 23, 42, 0.06);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  color: var(--azul-oscuro);
+  background-color: var(--blanco);
+  line-height: 1.6;
+}
+
+img, svg {
+  max-width: 100%;
+  display: block;
+}
+
+.contenedor {
+  width: 90%;
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+/* ================= BOTONES ================= */
+.btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+  cursor: pointer;
+}
+
+.btn-primario {
+  background-color: var(--verde-primario);
+  color: var(--blanco);
+}
+
+.btn-primario:hover {
+  background-color: var(--verde-oscuro);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(16, 185, 129, 0.25);
+}
+
+.btn-secundario {
+  background-color: var(--blanco);
+  color: var(--azul-oscuro);
+  border: 2px solid var(--azul-oscuro);
+}
+
+.btn-secundario:hover {
+  background-color: var(--azul-oscuro);
+  color: var(--blanco);
+  transform: translateY(-2px);
+}
+
+.btn-grande {
+  padding: 0.95rem 2rem;
+  font-size: 1.05rem;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+  background-color: var(--blanco);
+  border-bottom: 1px solid var(--borde);
+  padding: 1rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-contenido {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  font-size: 1.4rem;
+  color: var(--azul-oscuro);
+  letter-spacing: -0.02em;
+}
+
+.logo strong {
+  color: var(--verde-primario);
+  font-weight: 800;
+}
+
+.nav-enlaces {
+  display: flex;
+  align-items: center;
+  gap: 1.75rem;
+}
+
+.nav-enlaces a:not(.btn) {
+  text-decoration: none;
+  color: var(--texto-gris);
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.nav-enlaces a:not(.btn):hover {
+  color: var(--verde-primario);
+}
+
+/* ================= HERO SECTION ================= */
+.hero {
+  padding: 4.5rem 0;
+}
+
+.grid-dos-columnas {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.hero-texto h1 {
+  font-size: clamp(2.1rem, 4vw, 3rem);
+  font-weight: 800;
+  line-height: 1.15;
+  margin-bottom: 1.25rem;
+  color: var(--azul-oscuro);
+}
+
+.subtitulo-hero {
+  font-size: 1.15rem;
+  color: var(--texto-gris);
+  margin-bottom: 2rem;
+}
+
+.ilustracion-svg {
+  width: 100%;
+  max-width: 440px;
+  margin: 0 auto;
+}
+
+/* ================= BENEFICIOS ================= */
+.beneficios {
+  padding: 4.5rem 0;
+  background-color: var(--fondo-claro);
+}
+
+.beneficios-texto h2 {
+  font-size: clamp(1.7rem, 3vw, 2.2rem);
+  font-weight: 800;
+  line-height: 1.25;
+  margin-bottom: 1.5rem;
+}
+
+.lista-beneficios {
+  list-style: none;
+  margin-bottom: 2rem;
+}
+
+.lista-beneficios li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+  margin-bottom: 1rem;
+  font-size: 1.05rem;
+  color: var(--texto-gris);
+}
+
+.lista-beneficios .check {
+  background-color: var(--verde-suave);
+  color: var(--verde-oscuro);
+  font-weight: 800;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+/* ================= CÓMO TRABAJAMOS (FRANJA VERDE OSCURA) ================= */
+.pasos {
+  padding: 5rem 0;
+  background-color: var(--verde-oscuro);
+}
+
+.titulo-centrado {
+  text-align: center;
+  font-size: clamp(1.8rem, 3vw, 2.3rem);
+  font-weight: 800;
+  margin-bottom: 0.75rem;
+}
+
+.texto-blanco {
+  color: var(--blanco);
+}
+
+.subtitulo-centrado {
+  text-align: center;
+  color: var(--texto-gris);
+  font-size: 1.1rem;
+  max-width: 650px;
+  margin: 0 auto 3rem auto;
+}
+
+.pasos .titulo-centrado {
+  margin-bottom: 3rem;
+}
+
+.grid-tres-columnas {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.tarjeta-paso {
+  background-color: var(--blanco);
+  padding: 2rem;
+  border-radius: var(--radio);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.numero-paso {
+  display: inline-block;
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--verde-primario);
+  margin-bottom: 0.5rem;
+}
+
+.tarjeta-paso h3 {
+  font-size: 1.25rem;
+  color: var(--azul-oscuro);
+  margin-bottom: 0.75rem;
+}
+
+.tarjeta-paso p {
+  color: var(--texto-gris);
+  font-size: 0.98rem;
+}
+
+/* ================= WEBS IMPULSADAS (PORTAFOLIO) ================= */
+.portafolio {
+  padding: 5rem 0;
+}
+
+.grid-proyectos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+  gap: 2.25rem;
+}
+
+.tarjeta-proyecto {
+  background-color: var(--blanco);
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  overflow: hidden;
+  box-shadow: var(--sombra);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease;
+}
+
+.tarjeta-proyecto:hover {
+  transform: translateY(-5px);
+}
+
+.proyecto-imagen {
+  width: 100%;
+  height: 210px;
+  background-color: var(--fondo-claro);
+  border-bottom: 1px solid var(--borde);
+  overflow: hidden;
+}
+
+.proyecto-imagen img {
+  width: 100%;
+  height: 100%;
+  object-fit: reverse-cover;
+  object-position: top;
+}
+
+.placeholder-img {
+  width: 100%;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+  color: var(--texto-gris);
+  font-weight: 600;
+  background-color: #E2E8F0;
+}
+
+.proyecto-info {
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.etiqueta-rubro {
+  display: inline-block;
+  align-self: flex-start;
+  background-color: var(--verde-suave);
+  color: var(--verde-oscuro);
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 0.25rem 0.75rem;
+  border-radius: 99px;
+  margin-bottom: 0.75rem;
+}
+
+.proyecto-info h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.proyecto-info p {
+  color: var(--texto-gris);
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+  flex-grow: 1;
+}
+
+.enlace-vivo {
+  color: var(--verde-oscuro);
+  font-weight: 700;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.enlace-vivo:hover {
+  color: var(--verde-primario);
+  text-decoration: underline;
+}
+
+/* ================= CTA FINAL ================= */
+.cta-final {
+  padding: 5rem 0;
+  background-color: var(--fondo-claro);
+  border-top: 1px solid var(--borde);
+  text-align: center;
+}
+
+.cta-contenido h2 {
+  font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+  font-weight: 800;
+  margin-bottom: 0.75rem;
+}
+
+.cta-contenido p {
+  color: var(--texto-gris);
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+}
+
+.cta-botones {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+/* ================= FOOTER ================= */
+.footer {
+  background-color: var(--azul-oscuro);
+  color: var(--blanco);
+  padding: 4.5rem 0;
+  text-align: center;
+}
+
+.footer-sub {
+  color: #94A3B8;
+  font-size: 0.9rem;
+  margin-top: 0.35rem;
+}
+
+/* ================= RESPONSIVE (CELULARES Y TABLETS) ================= */
+@media (max-width: 850px) {
+  .grid-dos-columnas,
+  .grid-tres-columnas {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .invertir-movil .beneficios-visual {
+    order: 2;
+  }
+
+  .nav-enlaces a:not(.btn) {
+    display: none;
+  }
+
+  .hero {
+    padding: 3rem 0;
+  }
+}
