@@ -1,2 +1,4 @@
 User-agent: *
-Allow: /cd
+Allow: /
+
+Sitemap: https://impulsoweb.servernt70.xyz/sitemap.xml
